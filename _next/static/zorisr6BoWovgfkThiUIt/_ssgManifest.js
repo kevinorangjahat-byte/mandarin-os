@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcurriculum\u002F[lessonId]","\u002Fexam\u002F[id]","\u002Fexam\u002Fhskk\u002F[set]","\u002Fgrammar\u002F[id]","\u002Freading\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
